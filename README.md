@@ -88,7 +88,7 @@
 <p>
   <img align="left" src="./assets/robot.svg" alt="" width="40" height="52">
   <strong>AI Coding Tools</strong><br>
-  Claude&nbsp;Code&nbsp;· Codex&nbsp;· Grok&nbsp;· Gemini
+  Claude&nbsp;Code&nbsp;· Codex&nbsp;· Grok&nbsp;· Gemini&nbsp;· Devin
 </p>
 
 <p align="center">
