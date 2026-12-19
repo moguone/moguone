@@ -74,6 +74,12 @@
 </p>
 
 <p>
+  <img align="left" src="./assets/iac.svg" alt="" width="40" height="52">
+  <strong>Infrastructure as Code</strong><br>
+  Ansible&nbsp;· Terraform&nbsp;· AWS&nbsp;CDK
+</p>
+
+<p>
   <img align="left" src="./assets/data.svg" alt="" width="40" height="52">
   <strong>Databases</strong><br>
   MySQL&nbsp;·&nbsp;PostgreSQL&nbsp;· Oracle&nbsp;·&nbsp;Redis&nbsp;· Elasticsearch
