@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/shonan-night.webp">
-    <img src="./assets/shonan.webp" width="100%" alt="moguone — Moguwan, a corgi in green headphones, codes at a desk overlooking Enoshima.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/shonan-night.svg">
+    <img src="./assets/shonan.svg" width="100%" alt="moguone — Moguwan, a corgi in green headphones, codes at a desk overlooking Enoshima.">
   </picture>
 </p>
 
